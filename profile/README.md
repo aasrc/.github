@@ -17,7 +17,6 @@ picture against its netlist, ngspice decks for every benchmark, and the results 
 - **[README](https://github.com/aasrc/4LAL#readme)**: what it is and how to get started (Python 3, Pillow, ngspice).
 - **[Tutorial](https://github.com/aasrc/4LAL/blob/main/TUTORIAL.md)**: one benchmark built with 2 to 6 t-gates in series,
   checked and simulated.
-- **[Exercises](https://github.com/aasrc/4LAL/blob/main/EXERCISES.md)**: further constructions, with their answers.
 - **[AGENTS.md](https://github.com/aasrc/4LAL/blob/main/AGENTS.md)**: for Claude Code, Codex and the like.
 - **[Results](https://github.com/aasrc/4LAL/releases)**: the ngspice logs behind the tables, as a dated archive.
 
