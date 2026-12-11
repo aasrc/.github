@@ -1,35 +1,22 @@
 # aasrc
 
-Adiabatic circuits as source: ngspice netlists of reversible (adiabatic) logic, with the Python that writes, checks, draws and
-simulates them, made to be worked on with an AI coding assistant.
+aasrc is where the Adiabatic Analysis project shares its software and documents, on reversible (adiabatic) logic
+circuits. The project's main page is [revcomp.org/aa-project](https://revcomp.org/aa-project/).
 
-## [4LAL](https://github.com/aasrc/4LAL): bolt-ons for 2LAL and quad-rail 2LAL
+- **[4LAL](https://github.com/aasrc/4LAL)**: a synthesizer that turns a logic function into ngspice decks of 4LAL
+  (quad-rail 2LAL), with a cell library, unit-test benches, and decks and simulation results for twenty published
+  benchmarks.
+  [README](https://github.com/aasrc/4LAL#readme) · [Tutorial](https://github.com/aasrc/4LAL/blob/main/TUTORIAL.md) ·
+  [Results](https://github.com/aasrc/4LAL/releases)
+- **[walker](https://github.com/aasrc/walker)**: a static checker that reads a 2LAL or 4LAL ngspice deck and, without
+  simulating it, reports where the circuit breaks the adiabatic rules and writes out the logic it computes.
+  [README](https://github.com/aasrc/walker#readme)
+- **[Notation](https://github.com/aasrc/.github/blob/main/notation.md)**: the notation these repositories share for rails,
+  power clocks, waveform pictograms and logic equations.
+- **Use with AI**: clone a repository into a Claude Code or Codex session (a paid account is needed) and ask the AI to
+  look for AGENTS.md files.
 
-Michael Frank's 2LAL builds two-input AND and OR gates, so a wider function is a tree of them, and the intermediate values of
-the tree are carried in registers until they are decomputed. A *bolt-on* computes a wider function in one gate and returns
-its internal nodes to rest with a *twin* network [Younis-94], so nothing intermediate is carried. With bolt-ons, quad-rail 2LAL
-(*4LAL*) needs 2.7x fewer t-gates than [Zulehner-19]'s fully pipelined circuits, as the geometric mean over its twenty
-benchmarks (built, with up to five t-gates in series).
+Software under the Apache License 2.0; the notation under CC BY 4.0.
 
-The repository holds the synthesizer, a library of cells and bolt-ons with unit-test benches, drawing programs that check each
-picture against its netlist, ngspice decks for every benchmark, and the results of simulating them.
-
-- **[README](https://github.com/aasrc/4LAL#readme)**: what it is and how to get started (Python 3, Pillow, ngspice).
-- **[Tutorial](https://github.com/aasrc/4LAL/blob/main/TUTORIAL.md)**: one benchmark built with 2 to 6 t-gates in series,
-  checked and simulated.
-- **[AGENTS.md](https://github.com/aasrc/4LAL/blob/main/AGENTS.md)**: for Claude Code, Codex and the like.
-- **[Results](https://github.com/aasrc/4LAL/releases)**: the ngspice logs behind the tables, as a dated archive.
-
-Apache License 2.0.
-
-## Contact
-
-Erik DeBenedictis, Zettaflops LLC: erikdebenedictis@zettaflops.org or zettaflopsllc@gmail.com.
-
+Contact: Erik DeBenedictis, Zettaflops LLC, erikdebenedictis@zettaflops.org or zettaflopsllc@gmail.com.
 The software was written by Claude (Anthropic's AI model), directed by Erik DeBenedictis.
-
-References:
-- [Younis-94] S. G. Younis, *Asymptotically Zero Energy Computing Using Split-Level Charge Recovery Logic*, Ph.D. thesis,
-  MIT, 1994.
-- [Zulehner-19] A. Zulehner, M. P. Frank, R. Wille, "Design automation for adiabatic circuits," ASP-DAC 2019
-  (arXiv:1809.02421).
