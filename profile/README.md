@@ -11,6 +11,10 @@ circuits. The project's main page is [revcomp.org/aa-project](https://revcomp.or
 - **[walker](https://github.com/aasrc/walker)**: a static checker that reads a 2LAL or 4LAL ngspice deck and, without
   simulating it, reports where the circuit breaks the adiabatic rules and writes out the logic it computes.
   [README](https://github.com/aasrc/walker#readme)
+- **[layout](https://github.com/aasrc/layout)**: a flow that lays out a 4LAL ring in SkyWater's open sky130 process
+  with open-source tools (Magic, OpenROAD, netgen): the cell, placement and routing, DRC and LVS, and an ngspice
+  simulation of the circuit with the routed wires' capacitances.
+  [README](https://github.com/aasrc/layout#readme)
 - **[Notation](https://github.com/aasrc/.github/blob/main/notation.md)**: the notation these repositories share for rails,
   power clocks, waveform pictograms and logic equations.
 - **Use with AI**: clone a repository into a Claude Code or Codex session (a paid account is needed) and ask the AI to
